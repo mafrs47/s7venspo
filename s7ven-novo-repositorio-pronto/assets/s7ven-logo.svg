@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 452" role="img" aria-labelledby="title">
+  <title id="title">Logo S7VEN</title>
+  <rect width="520" height="452" fill="transparent"/>
+  <g fill="#ffffff">
+    <path d="M103 99h157l-27 46h-51l14 23h122l-30 45H169L103 99Z"/>
+    <path d="M181 235h66l-26 45 39 67-93-157h59l-45 45Z"/>
+    <path d="M287 99h130L260 370l-38-68 92-157h-52l25-46Z"/>
+  </g>
+  <path fill="#050606" d="M196 168h128l-26 45H170l26-45Z"/>
+  <path fill="#050606" d="M222 302l93-157h-52l25-46h-28l-68 118 30 85Z"/>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="title">
+  <title id="title">Carrinho</title>
+  <path fill="none" stroke="#a8b66a" stroke-linecap="round" stroke-linejoin="round" stroke-width="5" d="M8 11h8l6.5 31h27L56 21H20"/>
+  <circle cx="27" cy="51" r="4.5" fill="#a8b66a"/>
+  <circle cx="47" cy="51" r="4.5" fill="#a8b66a"/>
+</svg>

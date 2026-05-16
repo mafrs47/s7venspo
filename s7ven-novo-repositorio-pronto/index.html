@@ -1,0 +1,308 @@
+﻿<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>S7VEN | Roupas e Artigos Militares</title>
+    <meta
+      name="description"
+      content="S7VEN: loja de roupas, artigos militares, calçados, mochilas e acessórios táticos com atendimento pelo WhatsApp."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css?v=20260510-logo-respiro" />
+  </head>
+  <body>
+    <header class="site-header" id="topo">
+      <a class="brand" href="#topo" aria-label="S7VEN início">
+        <span class="brand-mark">
+          <img src="assets/logo-s7ven-transparent.png" alt="" />
+        </span>
+        <span class="brand-copy">
+          <strong>S7VEN</strong>
+          <small class="brand-location">
+            <span class="location-flags" aria-hidden="true">
+              <img src="assets/brazil-flag.svg" alt="" />
+              <img src="assets/sao-paulo-olivenca-flag.jpg" alt="" />
+            </span>
+            <span>S7VEN SÃO PAULO DE OLIVENÇA</span>
+          </small>
+        </span>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-label="Abrir menu" data-nav-toggle>
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="main-nav" data-nav>
+        <a href="#produtos">Produtos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#contato">Contato</a>
+      </nav>
+
+      <button class="cart-button" type="button" data-cart-open aria-label="Abrir carrinho">
+        <span class="cart-icon"><img src="assets/cart-icon.svg" alt="" /></span>
+        <span>Carrinho</span>
+        <strong data-cart-count>0</strong>
+      </button>
+    </header>
+
+    <main>
+      <section class="hero">
+        <img class="hero-bg" src="assets/s7ven-hero.png" alt="Roupas e artigos militares da loja S7VEN" />
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+          <img class="hero-logo" src="assets/logo-s7ven-transparent.png" alt="Logo S7VEN" />
+          <h1>S7VEN</h1>
+          <p>Loja masculina de roupas, acessórios e artigos militares.</p>
+        </div>
+      </section>
+
+      <section class="section" id="produtos">
+        <div class="section-heading">
+          <div>
+            <h2>Produtos</h2>
+          </div>
+          <div class="filters" role="group" aria-label="Filtrar produtos">
+            <button class="filter active" type="button" data-filter="todos">Todos</button>
+            <button class="filter" type="button" data-filter="roupas">Roupas</button>
+            <button class="filter" type="button" data-filter="artigos-militares">Artigos militares</button>
+            <button class="filter" type="button" data-filter="calcados">Calçados</button>
+            <button class="filter" type="button" data-filter="bones">Bonés</button>
+            <button class="filter" type="button" data-filter="mochilas">Mochila</button>
+            <button class="filter" type="button" data-filter="armamentos">Acessórios</button>
+          </div>
+        </div>
+
+        <div class="product-grid" data-products></div>
+      </section>
+
+      <section class="section split" id="sobre">
+        <div>
+          <p class="eyebrow">S7VEN SPO</p>
+          <h2>Preto no visual, militar nos detalhes.</h2>
+          <p>
+            A S7VEN organiza duas frentes: roupas com pegada urbana e tática, e
+            artigos militares separados para quem procura acessórios funcionais,
+            resistentes e bem apresentados.
+          </p>
+        </div>
+        <div class="feature-list">
+          <article>
+            <span>01</span>
+            <strong>Roupas variadas</strong>
+            <p>Moletons, camisetas, calças cargo, jaquetas, bonés e bermudas.</p>
+          </article>
+          <article>
+            <span>02</span>
+            <strong>Artigos militares</strong>
+            <p>Mochilas, cintos, luvas, patches, coldres e acessórios de apoio.</p>
+          </article>
+          <article>
+            <span>03</span>
+            <strong>Consulta pelo WhatsApp</strong>
+            <p>Envie a lista para conferir estoque, tamanhos, cores e entrega.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="contact-band" id="contato">
+        <div>
+          <p class="eyebrow">Atendimento</p>
+          <h2>Fale com a S7VEN</h2>
+          <p>Solicite tamanhos, disponibilidade, entrega e atendimento pelo WhatsApp.</p>
+          <div class="partner-list" aria-label="Sócios da S7VEN">
+            <span>Sócios</span>
+            <a href="https://www.instagram.com/diego47ll?igsh=emhhbGJ5OXJ6dTFp&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Diego Rafael</a>
+            <a href="https://www.instagram.com/marlusseth?igsh=MWR0b3UyZmF4dm55MQ==" target="_blank" rel="noopener noreferrer">Marlus Seth</a>
+          </div>
+        </div>
+        <div class="contact-actions">
+          <button class="button primary contact-button" type="button" data-whatsapp-quick>WhatsApp</button>
+          <a class="social-button instagram" href="#" target="_blank" rel="noopener noreferrer" data-instagram-link>
+            <img src="assets/instagram-icon.svg" alt="" />
+            <span>Instagram</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="section admin-section" id="s7ven-admin" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Painel da loja</p>
+            <h2>Adicionar e editar produtos</h2>
+          </div>
+          <button class="button ghost admin-logout" type="button" data-admin-logout>Sair do painel</button>
+        </div>
+
+        <form class="admin-login" data-admin-login>
+          <div>
+            <p class="eyebrow">Acesso restrito</p>
+            <h3>Login do administrador</h3>
+            <p>Entre para cadastrar, editar ou excluir produtos da loja.</p>
+          </div>
+          <label>
+            Usuário
+            <input name="username" type="text" autocomplete="username" placeholder="admin" required />
+          </label>
+          <label>
+            Senha
+            <input name="password" type="password" autocomplete="current-password" placeholder="Senha do painel" required />
+          </label>
+          <button class="button primary full" type="submit">Entrar no painel</button>
+          <strong class="login-error" data-login-error></strong>
+        </form>
+
+        <div class="admin-layout" data-admin-panel hidden>
+          <form class="product-form" data-product-form>
+            <input type="hidden" name="id" />
+            <input type="hidden" name="images" data-product-images-value />
+            <label>
+              Nome do produto
+              <input name="name" type="text" placeholder="Ex: Moletom preto S7VEN" required />
+            </label>
+            <label>
+              Categoria
+              <select name="category" required>
+                <option value="roupas">Roupas</option>
+                <option value="artigos-militares">Artigos militares</option>
+                <option value="calcados">Calçados</option>
+                <option value="bones">Bonés</option>
+                <option value="mochilas">Mochila</option>
+                <option value="armamentos">Acessórios</option>
+              </select>
+            </label>
+            <label>
+              Preço
+              <input name="price" type="text" inputmode="decimal" placeholder="Ex: 159,90" required />
+            </label>
+            <label class="promo-toggle">
+              <input name="promotionActive" type="checkbox" data-promo-toggle />
+              <span>Ativar promoção neste produto</span>
+            </label>
+            <label class="status-toggle">
+              <input name="soldOut" type="checkbox" />
+              <span>Marcar produto como esgotado</span>
+            </label>
+            <div class="promo-fields" data-promo-fields>
+              <label>
+                Preço de promoção à vista
+                <input name="promotionPrice" type="text" inputmode="decimal" placeholder="Ex: 129,90" />
+              </label>
+              <label>
+                Preço no cartão opcional
+                <input name="cardPrice" type="text" inputmode="decimal" placeholder="Ex: 149,90" />
+              </label>
+            </div>
+            <label>
+              Descrição
+              <textarea name="description" rows="3" placeholder="Descrição curta do produto"></textarea>
+            </label>
+            <label>
+              Foto 1
+              <input name="photo1" type="file" accept="image/*" data-product-photo-slot="0" />
+            </label>
+            <label>
+              Foto 2
+              <input name="photo2" type="file" accept="image/*" data-product-photo-slot="1" />
+            </label>
+            <label>
+              Foto 3
+              <input name="photo3" type="file" accept="image/*" data-product-photo-slot="2" />
+            </label>
+            <div class="image-preview" data-image-preview>Sem fotos selecionadas</div>
+            <button class="button ghost" type="button" data-remove-image>Remover fotos</button>
+            <label>
+              Tamanhos
+              <input name="sizes" type="text" placeholder="Ex: P, M, G, GG" required />
+            </label>
+            <label>
+              Cores
+              <input name="colors" type="text" placeholder="Ex: Preto, Verde militar, Caqui" required />
+            </label>
+            <div class="form-actions">
+              <button class="button primary" type="submit">Salvar produto</button>
+              <button class="button ghost" type="button" data-new-product>Novo</button>
+              <button class="button danger" type="button" data-reset-products>Limpar catálogo</button>
+            </div>
+            <strong class="admin-status" data-admin-status></strong>
+          </form>
+
+          <div class="product-manager">
+            <div class="manager-head">
+              <strong>Produtos cadastrados</strong>
+              <span data-product-total>0 itens</span>
+            </div>
+            <div class="manager-list" data-manager-list></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="cart-drawer" data-cart-drawer aria-hidden="true">
+      <div class="cart-head">
+        <div>
+          <p class="eyebrow">Carrinho</p>
+          <h2>Seu carrinho</h2>
+        </div>
+        <button class="icon-button" type="button" data-cart-close aria-label="Fechar carrinho">X</button>
+      </div>
+
+      <div class="cart-items" data-cart-items></div>
+
+      <form class="checkout" data-checkout>
+        <label>
+          Nome
+          <input name="name" type="text" placeholder="Seu nome" autocomplete="name" />
+        </label>
+        <label>
+          Bairro / cidade
+          <input name="location" type="text" placeholder="Ex: Centro, São Paulo" autocomplete="address-level2" />
+        </label>
+        <label>
+          Observações
+          <textarea name="notes" rows="3" placeholder="Tamanho, cor ou dúvida"></textarea>
+        </label>
+        <div class="totals">
+          <span>Subtotal</span>
+          <strong data-cart-subtotal>R$ 0,00</strong>
+        </div>
+        <button class="button primary full" type="submit">Enviar carrinho</button>
+      </form>
+    </aside>
+    <div class="cart-backdrop" data-cart-backdrop></div>
+
+    <div class="whatsapp-modal" data-whatsapp-modal hidden>
+      <div class="whatsapp-box">
+        <button class="icon-button" type="button" data-whatsapp-close aria-label="Fechar escolha de WhatsApp">X</button>
+        <p class="eyebrow">Atendimento</p>
+        <h2>Escolha o WhatsApp</h2>
+        <p>Selecione o número para continuar o atendimento.</p>
+        <div class="whatsapp-options">
+          <button class="button primary full" type="button" data-whatsapp-number="primary">WhatsApp 97</button>
+          <button class="button primary full" type="button" data-whatsapp-number="secondary">WhatsApp 92</button>
+        </div>
+      </div>
+    </div>
+
+    <button class="floating-whatsapp" type="button" data-whatsapp-quick aria-label="WhatsApp da S7VEN">
+      <img src="assets/whatsapp-icon.svg" alt="" />
+    </button>
+
+    <footer>
+      <span class="footer-brand">
+        <img src="assets/logo-s7ven-transparent.png" alt="" />
+        <strong>S7VEN</strong>
+      </span>
+      <span>Roupas e artigos militares</span>
+    </footer>
+
+    <script src="script.js?v=20260510-categorias"></script>
+  </body>
+</html>

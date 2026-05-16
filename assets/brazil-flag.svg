@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 50" role="img" aria-labelledby="title">
+  <title id="title">Bandeira do Brasil</title>
+  <rect width="72" height="50" fill="#009b3a" rx="3"/>
+  <path fill="#ffdf00" d="M36 6 66 25 36 44 6 25 36 6Z"/>
+  <circle cx="36" cy="25" r="11" fill="#002776"/>
+  <path fill="#fff" d="M25.6 21.5c7.6-1.2 14.4-.1 21 3.4l-1.1 2c-6-3.2-12.3-4.2-19.5-3.1l-.4-2.3Z"/>
+</svg>
